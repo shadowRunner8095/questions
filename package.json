@@ -4,6 +4,7 @@
   "description": "",
   "main": "index.js",
   "scripts": {
+    "prepare": "echo 'preparing' && chmod -R a-w apps/vite_sandbox/src/models/",
     "test": "pnpm -r test",
     "dev": "pnpm -r dev"
   },
